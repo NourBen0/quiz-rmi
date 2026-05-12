@@ -15,7 +15,7 @@
 
 ---
 
-# 📌 Présentation
+# Présentation
 
 Ce projet implémente un système de **Quiz Distribué** basé sur la technologie **Java RMI (Remote Method Invocation)**.
 
@@ -34,7 +34,7 @@ Le système est conçu autour d’un **Load Balancer central** qui distribue les
 
 ---
 
-# 🏗️ Architecture Générale
+# Architecture Générale
 
 ```text
                     ┌───────────────────┐
@@ -74,7 +74,7 @@ Le système est conçu autour d’un **Load Balancer central** qui distribue les
 
 ---
 
-# 📁 Structure du Projet
+# Structure du Projet
 
 ```text
 quiz-rmi-final/
@@ -101,7 +101,7 @@ quiz-rmi-final/
 
 ---
 
-# 🚀 Fonctionnalités
+# Fonctionnalités
 
 ## ✅ Communication Distribuée
 
@@ -174,7 +174,7 @@ Chaque client possède :
 
 ---
 
-# 🧩 Interface Remote
+# Interface Remote
 
 ```java
 public interface IQuizService extends Remote {
@@ -237,7 +237,7 @@ int score = service.getScore(sessionId);
 
 ---
 
-# 🛠️ Compilation
+#  Compilation
 
 ## Linux / macOS
 
@@ -256,7 +256,7 @@ bash build.sh
 
 ---
 
-# ▶️ Exécution
+#  Exécution
 
 ## Démarrer le système complet
 
@@ -273,7 +273,7 @@ bash start.sh
 
 ---
 
-# 📜 Script build.sh
+# Script build.sh
 
 ```bash
 #!/bin/bash
@@ -291,7 +291,7 @@ echo "Compilation terminée."
 
 ---
 
-# 📜 Script start.sh
+#  Script start.sh
 
 ```bash
 #!/bin/bash
@@ -317,7 +317,7 @@ java -cp out client.QuizClient
 
 ---
 
-# 💡 Concepts d’Architecture Utilisés
+#  Concepts d’Architecture Utilisés
 
 | Concept | Implémentation |
 |---|---|
@@ -330,7 +330,7 @@ java -cp out client.QuizClient
 
 ---
 
-# 📊 Avantages de l’Architecture
+# Avantages de l’Architecture
 
 ✅ Scalabilité horizontale  
 ✅ Haute disponibilité  
@@ -342,7 +342,7 @@ java -cp out client.QuizClient
 
 ---
 
-# 📚 Prérequis
+# Prérequis
 
 - Java JDK 8+
 - Git
@@ -351,7 +351,7 @@ java -cp out client.QuizClient
 
 ---
 
-# 🧪 Exemple d’Exécution
+# Exemple d’Exécution
 
 ```text
 Load Balancer démarré sur le port 1098
