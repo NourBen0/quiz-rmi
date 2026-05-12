@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🧠 Quiz Distribué avec Java RMI
+# Quiz Distribué avec Java RMI
 
 ### Architecture Distribuée • Load Balancer • Réplication • Tolérance aux Pannes
 
